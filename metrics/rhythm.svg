@@ -5,8 +5,8 @@
   <text x="28" y="55" fill="#8b949e" font-size="10">Flogss · default-branch history across every repo · private included</text>
   <line x1="28" y1="64" x2="812" y2="64" stroke="#21262d"/>
 
-  <text x="28" y="86" fill="#ff0000" font-size="24" font-weight="700">525</text><text x="28" y="104" fill="#8b949e" font-size="9.5" letter-spacing="0.4">COMMITS</text>
-  <text x="142" y="86" fill="#ff0000" font-size="24" font-weight="700">485</text><text x="142" y="104" fill="#8b949e" font-size="9.5" letter-spacing="0.4">LAST 365D</text>
+  <text x="28" y="86" fill="#ff0000" font-size="24" font-weight="700">538</text><text x="28" y="104" fill="#8b949e" font-size="9.5" letter-spacing="0.4">COMMITS</text>
+  <text x="142" y="86" fill="#ff0000" font-size="24" font-weight="700">498</text><text x="142" y="104" fill="#8b949e" font-size="9.5" letter-spacing="0.4">LAST 365D</text>
   <text x="256" y="86" fill="#ff0000" font-size="24" font-weight="700">77</text><text x="256" y="104" fill="#8b949e" font-size="9.5" letter-spacing="0.4">ACTIVE DAYS</text>
   <text x="370" y="86" fill="#ff0000" font-size="24" font-weight="700">1</text><text x="370" y="104" fill="#8b949e" font-size="9.5" letter-spacing="0.4">STREAK</text>
   <text x="484" y="86" fill="#ff0000" font-size="24" font-weight="700">8</text><text x="484" y="104" fill="#8b949e" font-size="9.5" letter-spacing="0.4">BEST STREAK</text>
@@ -33,11 +33,11 @@
 <rect x="286.3" y="225.9" width="12.1" height="28.1" rx="1.5" fill="#ff0000" opacity="0.55"/>
 <rect x="305.9" y="220.0" width="12.1" height="34.0" rx="1.5" fill="#ff0000" opacity="0.55"/>
 <rect x="325.5" y="172.0" width="12.1" height="82.0" rx="1.5" fill="#ff0000" opacity="1"/>
-<rect x="345.1" y="190.7" width="12.1" height="63.3" rx="1.5" fill="#ff0000" opacity="0.55"/>
-<rect x="364.6" y="216.5" width="12.1" height="37.5" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="345.1" y="188.4" width="12.1" height="65.6" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="364.6" y="208.3" width="12.1" height="45.7" rx="1.5" fill="#ff0000" opacity="0.55"/>
 <rect x="384.2" y="223.5" width="12.1" height="30.5" rx="1.5" fill="#ff0000" opacity="0.55"/>
-<rect x="403.8" y="221.2" width="12.1" height="32.8" rx="1.5" fill="#ff0000" opacity="0.55"/>
-<rect x="423.4" y="203.6" width="12.1" height="50.4" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="403.8" y="217.7" width="12.1" height="36.3" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="423.4" y="202.5" width="12.1" height="51.5" rx="1.5" fill="#ff0000" opacity="0.55"/>
 <rect x="443.0" y="247.0" width="12.1" height="7.0" rx="1.5" fill="#ff0000" opacity="0.55"/>
 <rect x="462.6" y="241.1" width="12.1" height="12.9" rx="1.5" fill="#ff0000" opacity="0.55"/>
 <rect x="482.1" y="229.4" width="12.1" height="24.6" rx="1.5" fill="#ff0000" opacity="0.55"/>
@@ -51,14 +51,14 @@
 <text x="449.0" y="267" fill="#8b949e" font-size="9" text-anchor="middle">21</text>
 
   <text x="556" y="148" fill="#ffffff" font-size="11" font-weight="600">By weekday</text>
-  <text x="556" y="163" fill="#8b949e" font-size="9">peak Fri</text>
-  <rect x="562.9" y="194.7" width="22.7" height="59.3" rx="1.5" fill="#ff0000" opacity="0.55"/>
-<rect x="599.5" y="178.1" width="22.7" height="75.9" rx="1.5" fill="#ff0000" opacity="0.55"/>
-<rect x="636.1" y="206.0" width="22.7" height="48.0" rx="1.5" fill="#ff0000" opacity="0.55"/>
-<rect x="672.7" y="190.3" width="22.7" height="63.7" rx="1.5" fill="#ff0000" opacity="0.55"/>
-<rect x="709.2" y="172.0" width="22.7" height="82.0" rx="1.5" fill="#ff0000" opacity="1"/>
-<rect x="745.8" y="193.8" width="22.7" height="60.2" rx="1.5" fill="#ff0000" opacity="0.55"/>
-<rect x="782.4" y="185.1" width="22.7" height="68.9" rx="1.5" fill="#ff0000" opacity="0.55"/>
+  <text x="556" y="163" fill="#8b949e" font-size="9">peak Tue</text>
+  <rect x="562.9" y="198.2" width="22.7" height="55.8" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="599.5" y="172.0" width="22.7" height="82.0" rx="1.5" fill="#ff0000" opacity="1"/>
+<rect x="636.1" y="208.9" width="22.7" height="45.1" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="672.7" y="194.1" width="22.7" height="59.9" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="709.2" y="176.9" width="22.7" height="77.1" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="745.8" y="197.4" width="22.7" height="56.6" rx="1.5" fill="#ff0000" opacity="0.55"/>
+<rect x="782.4" y="189.2" width="22.7" height="64.8" rx="1.5" fill="#ff0000" opacity="0.55"/>
 <text x="574.3" y="267" fill="#8b949e" font-size="9" text-anchor="middle">Mon</text>
 <text x="610.9" y="267" fill="#8b949e" font-size="9" text-anchor="middle">Tue</text>
 <text x="647.4" y="267" fill="#8b949e" font-size="9" text-anchor="middle">Wed</text>
